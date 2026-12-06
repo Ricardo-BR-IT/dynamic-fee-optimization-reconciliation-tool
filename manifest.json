@@ -1,0 +1,27 @@
+{
+  "slug": "dynamic-fee-optimization-reconciliation-tool",
+  "name": "Dynamic Fee Optimization & Reconciliation Tool",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • FinOps",
+  "pitch_summary": "Maximize your net revenue by automating fee calculations and reconciliation processes, reducing manual errors by 80% and improving cash flow visibility with real-time insights on D+0, D+14, and D+30 liberation rates.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_dynamic_fees",
+    "reconcile_settlements",
+    "generate_chargeback_reports"
+  ],
+  "sample_payload": {
+    "transaction_amount": 1500.0,
+    "payment_method": "PIX",
+    "settlement_period": "D+14",
+    "chargeback_evidence": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "read_payments",
+    "write_payments",
+    "read_account",
+    "write_account"
+  ],
+  "payment_url": "https://buy.stripe.com/fZuaEZaohaOmc0seMz9N21g"
+}
